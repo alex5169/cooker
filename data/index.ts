@@ -22,7 +22,7 @@ export const MEME_HEADER = `${NAME} memes`;
 export const MEME_DESCRIPTION = `The infinite meme collection - "there's always a ${NAME} for that."`;
 
 export const MEMES = [
-  { src: "/Cooker.png", alt: " vaping meme" },
+  { src: "/cooker.png", alt: " vaping meme" },
   { src: "/w2.jpg", alt: " anime Zoro meme" },
   { src: "/w3.jpg", alt: " sunglasses meme" },
   { src: "/w4.jpg", alt: " business meme" },
